@@ -3,7 +3,7 @@
 # 🎬 NETFLY `v3.0.3.7`
 **Free Cinema, TV Shows, Anime & 24/7 Live TV — Across Android, Windows, macOS, Linux & Web**
 
-[![Version](https://img.shields.io/badge/Version-v3.0.3.4-E50914?style=for-the-badge)](https://github.com/samiulfaysal/netfly-apps/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v3.0.7-E50914?style=for-the-badge)](https://github.com/samiulfaysal/netfly-apps/releases/latest)
 [![Android](https://img.shields.io/badge/Android-APK-10B981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-v3.0.3.4.apk)
 [![Windows](https://img.shields.io/badge/Windows-EXE-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-Setup-3.0.3.4.exe)
 [![macOS](https://img.shields.io/badge/macOS-Universal%20DMG-1F2937?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-mac.dmg)
@@ -24,11 +24,11 @@
 
 ---
 
-## 📦 Latest Release Binaries (`v3.0.3.7`)
+## 📦 Latest Release Binaries (`v3.0.7`)
 
 | Platform | Package Format | File Name | Direct Download |
 | :--- | :--- | :--- | :--- |
-| 🤖 **Android** | Universal APK (`5.52 MB`) | `Netfly-v3.0.3.4.apk` | [Download APK](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-v3.0.3.7.apk) |
+| 🤖 **Android** | Universal APK (`5.52 MB`) | `Netfly-v3.0.3.4.apk` | [Download APK](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-v3.0.7.apk) |
 | 🪟 **Windows** | Setup Installer (`78.80 MB`) | `Netfly-Setup-3.0.3.4.exe` | [Download Setup EXE](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-Setup-3.0.3.4.exe) |
 | 🪟 **Windows** | Standalone Portable (`78.53 MB`) | `Netfly-3.0.3.4-win.exe` | [Download Portable EXE](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-win.exe) |
 | 🍎 **macOS** | Universal DMG (`arm64` + `x64`) | `Netfly-3.0.3.4-mac.dmg` | [Download macOS DMG](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-mac.dmg) |
