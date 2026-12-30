@@ -24,7 +24,7 @@
 
 ---
 
-## 📦 Latest Release Binaries (`v3.0.3.4`)
+## 📦 Latest Release Binaries (`v3.0.3.7`)
 
 | Platform | Package Format | File Name | Direct Download |
 | :--- | :--- | :--- | :--- |
