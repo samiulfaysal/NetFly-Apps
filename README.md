@@ -28,7 +28,7 @@
 
 | Platform | Package Format | File Name | Direct Download |
 | :--- | :--- | :--- | :--- |
-| 🤖 **Android** | Universal APK (`5.52 MB`) | `Netfly-v3.0.3.4.apk` | [Download APK](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-v3.0.7.apk) |
+| 🤖 **Android** | Universal APK (`5.52 MB`) | `Netfly-v3.0.7.apk` | [Download APK](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-v3.0.7.apk) |
 | 🪟 **Windows** | Setup Installer (`78.80 MB`) | `Netfly-Setup-3.0.3.4.exe` | [Download Setup EXE](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-Setup-3.0.3.4.exe) |
 | 🪟 **Windows** | Standalone Portable (`78.53 MB`) | `Netfly-3.0.3.4-win.exe` | [Download Portable EXE](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-win.exe) |
 | 🍎 **macOS** | Universal DMG (`arm64` + `x64`) | `Netfly-3.0.3.4-mac.dmg` | [Download macOS DMG](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-mac.dmg) |
@@ -36,6 +36,6 @@
 | 🐧 **Linux** | Debian / Ubuntu Package (`x64`) | `Netfly-3.0.3.4-linux.deb` | [Download DEB](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-linux.deb) |
 
 ### 🔐 Verified SHA-256 Checksums
-- `Netfly-v3.0.3.4.apk`: `29CEA8A8D745E179F7611757131B0FAB7A32E19B973030766989C51F61D7DD7D`
+- `Netfly-v3.0.7.apk`: `29CEA8A8D745E179F7611757131B0FAB7A32E19B973030766989C51F61D7DD7D`
 - `Netfly-Setup-3.0.3.4.exe`: `221CF60A54624432373B80BAA0A5A2C3C734628923AF6752E402084B855F9B24`
 - `Netfly-3.0.3.4-win.exe`:
