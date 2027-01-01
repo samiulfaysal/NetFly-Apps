@@ -36,6 +36,6 @@
 | 🐧 **Linux** | Debian / Ubuntu Package (`x64`) | `Netfly-3.0.3.4-linux.deb` | [Download DEB](https://github.com/samiulfaysal/netfly-apps/releases/latest/download/Netfly-3.0.3.4-linux.deb) |
 
 ### 🔐 Verified SHA-256 Checksums
-- `netfly.apk`: `29CEA8A8D745E179F7611757131B0FAB7A32E19B973030766989C51F61D7DD7D`
+- `netfly.apk`: `FEBCC0793E9F0E1526D2245ECBE27AF11A121E434224BDCA8E635813B1C57AD6`
 - `Netfly-Setup-3.0.3.4.exe`: `221CF60A54624432373B80BAA0A5A2C3C734628923AF6752E402084B855F9B24`
 - `Netfly-3.0.3.4-win.exe`:
